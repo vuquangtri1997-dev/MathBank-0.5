@@ -1,0 +1,222 @@
+.shelfFilter {
+  gap: 12px;
+}
+.shelfFilter .search,
+.shelfFilter .row > .select:first-child:not(:last-child) {
+  flex: 1 1 255px;
+}
+.shelfFilter .row > .select {
+  max-width: 100%;
+}
+.shelfFilter .row > .select:first-child:has(+ .primary) {
+  flex: 0 1 auto;
+}
+.shelfPair {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 15px;
+}
+.shelfPair > * {
+  min-width: 0;
+}
+.shelfItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  overflow-wrap: anywhere;
+}
+.shelfItem input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+  min-height: 0;
+  accent-color: var(--green);
+  flex: none;
+  margin: 2px 0;
+  cursor: pointer;
+}
+.shelfCopy {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 7px;
+}
+.shelfCopy > h3 {
+  font-size: 17px;
+}
+.shelfCopy details {
+  color: var(--green);
+  font-size: 13px;
+}
+.shelfCopy details summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.shelfNote {
+  white-space: pre-wrap;
+  line-height: 1.7;
+  color: #34485f;
+  overflow-x: auto;
+}
+.shelf small,
+.topicCard small {
+  font-size: 12px;
+  color: var(--muted);
+}
+.shelfBadge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: var(--tint);
+  color: #00695e;
+}
+.shelfBadge.teacher {
+  background: #eaf0ff;
+  color: #355e9f;
+}
+.shelfBadge.student {
+  background: #f3ecff;
+  color: #6940a3;
+}
+.shelfBadge.private {
+  background: #f0f2f5;
+  color: #555f71;
+}
+.accessBar {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  margin-top: 4px;
+}
+.gradeChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.gradeChips button {
+  border-radius: 9px;
+  padding: 9px 15px;
+  font-size: 13px;
+  font-weight: 600;
+  background: var(--surface);
+  color: #40536c;
+}
+.gradeChips button:hover {
+  background: var(--tint);
+  color: var(--green);
+}
+.gradeChips button[aria-pressed='true'] {
+  background: var(--green);
+  color: white;
+}
+.topicCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 16px;
+}
+.topicCard {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  text-align: left;
+  padding: 20px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
+}
+.topicCard:hover {
+  border-color: #78c4b7;
+  box-shadow: 0 4px 14px #1145420d;
+}
+.topicTitle {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-top: 6px;
+}
+.topicCard > small {
+  margin-bottom: 8px;
+}
+.cardAction {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  margin-top: auto;
+  color: var(--muted);
+  font-size: 12px;
+  gap: 6px;
+}
+.cardAction .push,
+.cardAction svg:last-child {
+  font-weight: 600;
+  color: var(--green);
+}
+@media (max-width: 760px) {
+  .shelfItem {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .shelfItem > .row {
+    justify-content: flex-end;
+    width: 100%;
+  }
+  .shelfItem .tile {
+    display: none;
+  }
+  .shelfCopy {
+    flex-basis: 80%;
+  }
+  .shelfPair {
+    grid-template-columns: 1fr;
+  }
+  .shelfFilter .search,
+  .shelfFilter .row > .select:first-child:not(:last-child) {
+    flex-basis: 100%;
+  }
+  .shelfFilter .row > .select {
+    flex: 1 0 115px;
+  }
+  .shelfFilter .row > .select:first-child:has(+ .primary) {
+    flex: 1 0 150px;
+  }
+  .accessBar .push {
+    width: 100%;
+  }
+  .shelf .tabs {
+    max-width: 100%;
+  }
+  .shelf .tabs button {
+    font-size: 12px;
+    padding-inline: 8px;
+  }
+  .gradeChips {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .gradeChips button {
+    font-size: 12px;
+    padding: 10px 2px;
+  }
+}
+
+.docFields {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-inline-size: 0;
+}
+.gradeChips button {
+  text-align: center;
+}
+@media (max-width: 760px) {
+  .topicCard .push {
+    margin-left: auto;
+  }
+}

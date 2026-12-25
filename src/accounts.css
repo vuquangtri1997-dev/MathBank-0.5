@@ -1,0 +1,435 @@
+.loginPage {
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 32px 24px;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at top left, #e1f6f1, transparent 60%), #eff4f8;
+}
+.loginWindow {
+  display: grid;
+  grid-template-columns: 1.02fr 1fr;
+  max-width: 960px;
+  width: 100%;
+  min-height: 554px;
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow:
+    0 20px 75px #203b5314,
+    0 2px 9px #326a6810;
+}
+.loginIntro {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #e2faf3, #b4ecdf);
+  padding: 44px 0 34px;
+  gap: 30px;
+}
+.loginIntro .brand,
+.loginCopy {
+  margin-inline: 10%;
+}
+.loginCopy h1 {
+  font-size: clamp(25px, 3vw, 35px);
+  letter-spacing: -1.45px;
+  color: #0c403d;
+}
+.loginCopy p {
+  font-size: 18px;
+  color: #416664;
+  margin-top: 4px;
+}
+.loginArt {
+  width: 100%;
+  display: block;
+}
+.loginForm {
+  padding: 44px clamp(32px, 5vw, 66px);
+  justify-content: center;
+  gap: 26px;
+}
+.loginForm h2 {
+  font-size: 27px;
+  letter-spacing: -0.9px;
+  margin-bottom: 6px;
+}
+.loginForm .btn,
+.loginForm input {
+  min-height: 46px;
+  font-size: 14px;
+}
+.loginForm .btn.primary {
+  margin-top: 6px;
+}
+.loginForm summary,
+.taskResult summary {
+  font-weight: 500;
+  color: var(--green);
+  font-size: 13px;
+  cursor: pointer;
+}
+.loginForm details p {
+  font-size: 12px;
+  margin-top: 10px;
+}
+.passField {
+  position: relative;
+  display: block;
+}
+.passField .icon {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.passField input {
+  padding-right: 48px;
+}
+.formerror {
+  color: #a92b34;
+  background: #fff4f1;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 13px;
+}
+.roleCards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.roleCards .panel {
+  gap: 10px;
+}
+.roleCards strong {
+  font-size: 23px;
+}
+.roleCards button:hover,
+.roleCards button.selected {
+  border-color: var(--green);
+  background: #f1fcfa;
+}
+.roleCards button:nth-child(2) .tile {
+  color: #4468c7;
+  background: #eef3ff;
+}
+.roleCards button:nth-child(3) .tile {
+  color: #b26716;
+  background: #fff1d9;
+}
+.accountName {
+  min-width: 185px;
+  width: 26%;
+  overflow-wrap: anywhere;
+}
+.accountRow p,
+.roleCards p {
+  font-size: 12.5px;
+}
+.accountRow .btn {
+  font-size: 12px;
+}
+.panel .row > .search {
+  flex: 1;
+  min-width: min(240px, 100%);
+}
+.taskResult {
+  padding-top: 16px;
+  overflow-wrap: anywhere;
+}
+.assignForm {
+  align-items: end;
+}
+.assignForm .field {
+  flex: 1;
+  min-width: min(200px, 100%);
+}
+.reviewAnswer {
+  font-size: 14px;
+  line-height: 1.6;
+  background: var(--surface);
+  border-radius: 9px;
+  padding: 14px;
+  margin-top: 10px;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.reviewAnswer p {
+  font-weight: 600;
+  color: var(--green);
+}
+.reviewAnswer p:not(:first-child) {
+  margin-top: 14px;
+}
+.pupil main {
+  max-width: 1050px;
+}
+.pupil .person {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.pupil .exercise textarea {
+  margin-top: 12px;
+}
+@media (max-width: 760px) {
+  .loginWindow {
+    grid-template-columns: 1fr;
+    max-width: 440px;
+    min-height: auto;
+    border-radius: 17px;
+  }
+  .loginIntro {
+    padding: 22px 26px;
+    gap: 10px;
+    position: relative;
+    overflow: hidden;
+  }
+  .loginIntro .brand,
+  .loginCopy {
+    margin: 0;
+    z-index: 1;
+  }
+  .loginIntro .brand {
+    font-size: 20px;
+  }
+  .loginIntro .brand img {
+    width: 34px;
+  }
+  .loginIntro .loginArt {
+    position: absolute;
+    width: 185px;
+    right: -47px;
+    bottom: 0;
+    opacity: 0.84;
+  }
+  .loginCopy h1 {
+    font-size: 16px;
+    letter-spacing: -0.5px;
+  }
+  .loginCopy p {
+    font-size: 12px;
+    margin: 0;
+  }
+  .loginPage {
+    padding: 14px;
+  }
+  .loginForm {
+    padding: 26px;
+    gap: 18px;
+  }
+  .loginForm h2 {
+    font-size: 23px;
+  }
+  .roleCards {
+    gap: 6px;
+  }
+  .roleCards .tile,
+  .roleCards p {
+    display: none;
+  }
+  .roleCards h2 {
+    font-size: 13px;
+  }
+  .roleCards button.panel {
+    padding: 8px 4px;
+  }
+  .roleCards .row {
+    gap: 2px;
+    flex-direction: column;
+    align-items: center;
+  }
+  .roleCards .push {
+    margin: 0;
+  }
+  .accountRow .push {
+    margin: 0;
+  }
+  .accountRow .btn {
+    padding: 9px;
+  }
+  .pupil .brand {
+    font-size: 20px;
+  }
+  .pupil .brand img {
+    width: 30px;
+  }
+  .tools {
+    gap: 1px;
+  }
+  .tools .person {
+    gap: 2px;
+    margin: 0;
+    padding-left: 4px;
+  }
+  .pupil .sheet {
+    padding: 18px;
+  }
+}
+@media (max-width: 380px) {
+  .tools .person > svg,
+  .tools .icon[title='Hướng dẫn'] {
+    display: none;
+  }
+  .loginIntro .loginArt {
+    right: -71px;
+  }
+}
+
+.overviewTable {
+  overflow-x: auto;
+  max-width: 100%;
+}
+.overviewTable table:not(.compact) {
+  table-layout: auto;
+  min-width: 735px;
+  width: 100%;
+}
+.overviewTable table th,
+.overviewTable table td {
+  width: auto;
+  white-space: normal;
+  height: auto;
+  padding: 13px 12px;
+  text-align: center;
+}
+.overviewTable table td:first-child,
+.overviewTable table th:first-child {
+  text-align: left;
+  padding-left: 22px;
+  min-width: 155px;
+  overflow-wrap: anywhere;
+}
+.overviewTable tr {
+  cursor: default;
+}
+.overviewTable tfoot {
+  background: #edf9f6;
+  color: #0b6c61;
+  font-weight: 600;
+}
+.topicRow,
+.reviewMeta {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.topicText {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.topicRow small {
+  color: var(--muted);
+}
+.topicRow h3 {
+  margin: 5px 0 2px;
+}
+.topicText .row,
+.selfRate {
+  margin-top: 10px;
+}
+.scoreChip {
+  font-size: 12px;
+  line-height: 1.4;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 20px;
+  padding: 5px 11px;
+  white-space: nowrap;
+  background: #e7eef7;
+  font-weight: 600;
+}
+.scoreChip.wrong,
+.scoreChip.empty,
+.scoreChip.marked {
+  background: #fff0df;
+  color: #954514;
+}
+.scoreChip.right,
+.scoreChip.checked {
+  background: #def5ed;
+  color: #096455;
+}
+.reviewMeta {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+.reviewMeta b {
+  font-weight: 500;
+}
+.pupil .library > div:not(.push) {
+  min-width: 0;
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.pupil .sheet,
+.studentHero h1,
+.notice {
+  overflow-wrap: anywhere;
+}
+.pupil .hero > div {
+  max-width: 63%;
+}
+@media (min-width: 761px) {
+  .pupil .practiceInfo {
+    grid-template-columns: 2.5fr 1fr 1fr;
+  }
+}
+@media (max-width: 760px) {
+  .pupil .studentHero > div {
+    max-width: 100%;
+  }
+  .studentHero img {
+    opacity: 0.2;
+  }
+  .topicRow,
+  .reviewMeta {
+    flex-direction: column;
+    align-items: start;
+    gap: 10px;
+  }
+  .pupil .paneltop {
+    flex-wrap: wrap;
+    padding-block: 12px;
+    gap: 10px;
+  }
+  .pupil .library > div:not(.push) {
+    flex-basis: 70%;
+  }
+  .pupil .studentHero .row {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .pupil .studentHero .row .btn {
+    font-size: 12px;
+    padding-inline: 10px;
+  }
+  .pupil .tabs button {
+    font-size: 12px;
+    padding-inline: 9px;
+  }
+  .pupil .three {
+    grid-template-columns: 1fr 1fr;
+  }
+  .pupil .practiceInfo .field:last-child {
+    grid-column: 1/-1;
+  }
+}
+
+.smallMatrix {
+  display: none;
+}
+.smallMatrix .row {
+  margin-top: 8px;
+}
+@media (max-width: 850px) {
+  .overviewTable {
+    display: none;
+  }
+  .smallMatrix {
+    display: block;
+  }
+}

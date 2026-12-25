@@ -1,0 +1,7 @@
+Câu 1. Cho phương trình $x^2-14x+13=0$ có hai nghiệm $x_1,x_2$. Không giải phương trình, tính $P=x_1^2+x_2^2$.
+Đáp án: 170
+Lời giải: Theo Viète, $x_1+x_2=14$, $x_1x_2=13$. Suy ra $P=14^2-2\cdot13=170$.
+Câu 2. Tích hai nghiệm của phương trình $x^2-15x+26=0$ bằng bao nhiêu?
+A. 13    B. 26    C. 15    D. 14
+Đáp án: B
+Lời giải: Theo hệ thức Viète, $x_1x_2=26$.

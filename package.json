@@ -1,0 +1,33 @@
+{
+  "name": "mathbank",
+  "private": true,
+  "version": "0.5.0",
+  "description": "Ngân hàng câu hỏi và tạo đề Toán lớp 6–12",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "build": "node build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "dev": "node build.mjs --watch"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "5.3.1",
+    "@tesseract.js-data/vie": "1.0.0",
+    "@zip.js/zip.js": "2.28.0",
+    "fflate": "0.8.4",
+    "katex": "0.19.1",
+    "lucide-react": "1.95.0",
+    "pdfjs-dist": "6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "saxes": "6.0.0",
+    "tesseract.js": "7.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "prettier": "3.10.3"
+  }
+}
